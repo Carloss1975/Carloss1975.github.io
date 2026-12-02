@@ -1,0 +1,38 @@
+body {background-color:burlywood;
+
+}
+
+h1 {
+    background-color:grey;color:white;
+    border-left:red solid 5px; 
+    text-align:center
+
+}
+
+img {border:black solid 5px ;
+    border-radius: 20px; 
+        height:250px;
+        width:200px
+    
+     
+    
+
+}
+#content{text-align:center
+
+}
+
+#menu {text-align:center;
+
+}
+
+
+ul {
+
+}
+
+li { display:inline ;
+    border:black solid 1px
+
+}
+
